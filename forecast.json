@@ -15,77 +15,77 @@
     "freshness": {
       "NIKKEI225": {
         "ticker": "^N225",
-        "valid_points": 291,
+        "valid_points": 287,
         "latest_at_utc": "2026-12-25T06:00:00+00:00",
         "latest_price": 60245.0390625,
         "age_hours_at_common_end": 16.0
       },
       "TOPIX": {
         "ticker": "1306.T",
-        "valid_points": 291,
+        "valid_points": 287,
         "latest_at_utc": "2026-12-25T06:00:00+00:00",
         "latest_price": 411.20001220703125,
         "age_hours_at_common_end": 16.0
       },
       "DOW": {
         "ticker": "1546.T",
-        "valid_points": 294,
+        "valid_points": 286,
         "latest_at_utc": "2026-12-25T06:00:00+00:00",
         "latest_price": 198.6999969482422,
         "age_hours_at_common_end": 16.0
       },
       "NASDAQ": {
         "ticker": "1545.T",
-        "valid_points": 291,
+        "valid_points": 287,
         "latest_at_utc": "2026-12-25T06:00:00+00:00",
         "latest_price": 227.89999389648438,
         "age_hours_at_common_end": 16.0
       },
       "SP500": {
         "ticker": "1557.T",
-        "valid_points": 291,
+        "valid_points": 287,
         "latest_at_utc": "2026-12-25T06:00:00+00:00",
         "latest_price": 119000.0,
         "age_hours_at_common_end": 16.0
       },
       "JP10Y": {
         "ticker": "236A.T",
-        "valid_points": 249,
+        "valid_points": 252,
         "latest_at_utc": "2026-12-25T06:00:00+00:00",
         "latest_price": 447.3999938964844,
         "age_hours_at_common_end": 16.0
       },
       "US10Y": {
         "ticker": "2647.T",
-        "valid_points": 178,
+        "valid_points": 175,
         "latest_at_utc": "2026-12-25T06:00:00+00:00",
         "latest_price": 5843.0,
         "age_hours_at_common_end": 16.0
       },
       "USDJPY": {
         "ticker": "USDJPY=X",
-        "valid_points": 1023,
+        "valid_points": 1020,
         "latest_at_utc": "2026-12-25T08:00:00+00:00",
         "latest_price": 161.8000030517578,
         "age_hours_at_common_end": 14.0
       },
       "EURUSD": {
         "ticker": "EURUSD=X",
-        "valid_points": 1028,
+        "valid_points": 1025,
         "latest_at_utc": "2026-12-25T22:00:00+00:00",
         "latest_price": 1.0704345703125,
         "age_hours_at_common_end": 0.0
       },
       "GOLD": {
         "ticker": "GC=F",
-        "valid_points": 939,
+        "valid_points": 936,
         "latest_at_utc": "2026-12-24T18:00:00+00:00",
         "latest_price": 3646.699951171875,
         "age_hours_at_common_end": 28.0
       },
       "OIL_WTI": {
         "ticker": "CL=F",
-        "valid_points": 941,
+        "valid_points": 938,
         "latest_at_utc": "2026-12-24T18:00:00+00:00",
         "latest_price": 80.93000030517578,
         "age_hours_at_common_end": 28.0
@@ -95,7 +95,7 @@
       "status": "warning",
       "history_gap_status": "warning",
       "inference_precheck_status": "pass",
-      "checked_at_utc": "2026-12-26T03:20:58.683717+00:00",
+      "checked_at_utc": "2026-12-26T06:33:14.993186+00:00",
       "publication_action": "publish_new",
       "unresolved_slots": 712,
       "warning_assets": [
@@ -20967,25 +20967,25 @@
     }
   ],
   "runtime": {
-    "built_at_jst": "2026-12-26T12:21:19.897837+09:00",
-    "last_updated_at_jst": "2026-12-26T12:21:19.897837+09:00",
-    "data_fetched_at_jst": "2026-12-26T12:21:19.897837+09:00",
-    "forecast_updated_at_jst": "2026-12-26T12:21:19.897837+09:00",
-    "html_rendered_at_jst": "2026-12-26T12:21:19.897837+09:00",
+    "built_at_jst": "2026-12-26T15:33:41.743842+09:00",
+    "last_updated_at_jst": "2026-12-26T15:33:41.743842+09:00",
+    "data_fetched_at_jst": "2026-12-26T15:33:41.743842+09:00",
+    "forecast_updated_at_jst": "2026-12-26T15:33:41.743842+09:00",
+    "html_rendered_at_jst": "2026-12-26T15:33:41.743842+09:00",
     "python": "3.12.16",
     "numpy": "2.5.5",
     "torch": "2.10.0+cpu",
     "platform": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "model_inferences": 1056,
-    "fetch_seconds": 1.919863073000002,
-    "inference_seconds": 2.925910959999996,
-    "total_seconds": 23.973279311,
-    "peak_ram_mib": 334.016
+    "fetch_seconds": 1.8720433830000047,
+    "inference_seconds": 7.735054059999996,
+    "total_seconds": 30.140317671000005,
+    "peak_ram_mib": 333.117
   },
   "public_scores": {
     "status": "available",
     "model_run": "run_direct_20260309_180223",
-    "checked_at_utc": "2026-12-26T03:21:19+00:00",
+    "checked_at_utc": "2026-12-26T06:33:41+00:00",
     "horizons_hours": [
       1,
       6,
@@ -20997,12 +20997,12 @@
     "direction_accuracy_percent": 49.70622796709753,
     "mean_error_percent": 1.273737248096135,
     "skill_vs_zero": -0.8502267762169824,
-    "missing_actual_exclusions": 647,
+    "missing_actual_exclusions": 658,
     "late_publication_exclusions": 30,
     "method": "Confirmed public-repository publications; displayed percentage forecast; exact observed calendar-hour targets; pooled points; flat <0.01% excluded from direction; no imputation; settled observations frozen",
-    "pending_count": 215,
-    "waiting_for_target_count": 74,
-    "waiting_for_observed_price_count": 141,
+    "pending_count": 204,
+    "waiting_for_target_count": 60,
+    "waiting_for_observed_price_count": 144,
     "first_origin_utc": "2026-10-02T21:00:00+00:00",
     "last_target_utc": "2026-12-25T22:00:00+00:00",
     "by_asset_horizon": {
